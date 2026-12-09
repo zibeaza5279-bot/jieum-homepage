@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>지음 제작 문의 5가지 선택 | 다이마루 봉제공장 JIEUM</title>
+<meta name="description" content="지음 다이마루 봉제공장 제작 문의. 남성복·여성복, 원단 보유, 컬러·사이즈, 나염·자수, 컬러별 사이즈별 수량을 선택해 카카오톡 상담방에 전달하세요.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.jieumfactory.kr/openchat-inquiry.html">
+<meta property="og:type" content="website"><meta property="og:title" content="지음 제작 문의 · 선택형 5가지 질문">
+<meta property="og:description" content="5가지 질문을 선택하고 컬러별 사이즈별 수량을 입력해 지음 제작 상담방에 전달하세요.">
+<meta property="og:url" content="https://www.jieumfactory.kr/openchat-inquiry.html">
+<style>
+:root{--navy:#182333;--gold:#b99661;--ink:#202835;--muted:#596475;--bg:#f5f5f3;--line:#d8dde2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.65}
+a{color:inherit}button,input,select,textarea{font:inherit}
+button{cursor:pointer}header{background:#151c27;color:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+header a{text-decoration:none}header .brand{font-weight:800;font-size:23px;letter-spacing:3px}
+header .back{color:#e6d9c6;font-size:14px}.hero{background:linear-gradient(120deg,#182333,#34414d);color:#fff;padding:42px 5%}
+.hero>div{max-width:860px;margin:auto}.hero .eyebrow{font-size:12px;letter-spacing:2px;color:#dfc495;font-weight:800}
+.hero h1{font-size:clamp(27px,5vw,40px);line-height:1.3;margin:10px 0}.hero p{color:#e6ebef;margin:0;font-size:15px}
+main{max-width:860px;margin:auto;padding:22px 14px 70px}.intro{padding:18px 20px;border-radius:12px;background:#fff;border:1px solid #e2dfd9;margin-bottom:18px}
+.intro strong{display:block;margin-bottom:5px}.intro p{margin:0;color:var(--muted);font-size:14px}
+.step{background:#fff;border:1px solid #e2dfd9;border-radius:14px;padding:23px;margin:0 0 16px;box-shadow:0 4px 15px #19233306}
+.step-head{display:flex;align-items:center;gap:11px;margin-bottom:15px}.number{display:inline-grid;place-items:center;background:var(--navy);color:#fff;width:31px;height:31px;border-radius:50%;font-size:14px;font-weight:800;flex-shrink:0}
+.step h2{font-size:18px;line-height:1.45;margin:0}.sub{font-size:13px;color:var(--muted);margin:0 0 12px}
+fieldset{border:0;margin:0;padding:0;min-width:0}.choices{display:flex;gap:9px;flex-wrap:wrap}
+.choice{position:relative;display:inline-flex;flex:1 1 130px;min-width:110px;max-width:100%}
+.choice input{position:absolute;opacity:0;width:1px;height:1px}
+.choice span{display:grid;place-items:center;width:100%;padding:12px 13px;border:1.5px solid #cfd6dd;border-radius:10px;background:#fafafa;font-size:15px;font-weight:700;min-height:50px;text-align:center}
+.choice input:checked+span{border-color:#254f75;background:#eaf3fa;color:#193c5b;box-shadow:inset 0 0 0 1px #254f75}
+.choice input:focus-visible+span{outline:3px solid #b28f4e;outline-offset:3px}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:16px}.mini-title{font-weight:750;font-size:14px;margin-bottom:10px}
+.field{margin:13px 0 0}.field label{display:block;font-weight:700;margin-bottom:5px;font-size:14px}
+.field input,.field select,.field textarea,.matrix-row input{width:100%;border:1px solid #c7d0da;background:#fff;border-radius:8px;color:var(--ink);padding:12px;min-height:46px;outline-offset:2px}
+.field select{appearance:auto}.field small,.helper{display:block;font-size:12px;color:var(--muted);margin-top:7px}.helper{line-height:1.7}
+.matrix{display:grid;gap:9px}.matrix-row{display:grid;grid-template-columns:1.2fr .9fr .8fr auto;gap:8px;align-items:end;border-bottom:1px solid #edf0f2;padding-bottom:10px}
+.matrix-row label{display:block;font-size:12px;color:#526070;font-weight:700;margin:0 0 4px}.matrix-row input{min-width:0}.remove-row{border:1px solid #ccd2d7;background:#fff;border-radius:8px;padding:10px 11px;min-height:46px;color:#6e3b35}
+.add-row{border:1px dashed #8796a5;background:#f8fafc;color:#183c5c;border-radius:9px;min-height:43px;padding:8px 14px;margin-top:11px;font-weight:800}
+.total{padding:13px 16px;background:#edf3f7;border-radius:8px;font-weight:800;margin-top:13px}.note{font-size:13px;color:#526172;line-height:1.75;background:#f8f6f0;border-radius:8px;padding:10px 13px;margin-top:12px}
+.actions{background:#fff;border:1px solid #e2dfd9;border-radius:14px;padding:23px;margin-top:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;border:0;padding:13px 17px;text-decoration:none;font-weight:800;min-height:49px;line-height:1.35;text-align:center}
+.primary{background:var(--navy);color:#fff}.kakao{background:#fee500;color:#191919}.outline{border:1px solid #cbd3da;background:#fff;color:#203044}
+.action-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.action-row>*{flex:1 1 200px}
+#summary{width:100%;min-height:250px;resize:vertical;border:1px solid #cad2d9;border-radius:10px;padding:12px;line-height:1.7;margin-top:13px;font-size:14px;background:#fbfcfd}
+#output{margin-top:18px;border-top:1px solid #ddd;padding-top:15px}#output h3{font-size:18px;margin:0 0 6px}
+#status{min-height:22px;font-size:14px;font-weight:700;color:#206844}#error{font-size:14px;font-weight:700;color:#b33434}
+footer{background:#151c27;color:#dce0e5;padding:28px 18px 90px;font-size:13px;text-align:center}
+footer a{color:#e0cbab}.fixed-help{position:fixed;bottom:12px;right:12px;border-radius:999px;background:#fee500;color:#151515;text-decoration:none;padding:10px 17px;font-weight:800;box-shadow:0 5px 20px #0002;border:2px solid white;font-size:14px}
+@media(max-width:570px){.hero{padding:33px 6%}.step{padding:18px 15px}.step h2{font-size:17px}.dual{grid-template-columns:1fr}.choice{flex-basis:100px}.matrix-row{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,.75fr)}.remove-row{grid-column:1/-1;min-height:34px;padding:4px}.action-row>*{flex-basis:100%}main{padding:15px 10px 60px}.fixed-help{left:12px;right:12px;text-align:center;border-radius:12px}}
+</style>
+<script src="/analytics-config.js" defer></script><script src="/site-tools.js" defer></script>
+</head><body>
+<header><a class="brand" href="/">JIEUM</a><a class="back" href="/">홈페이지로 돌아가기 ↗</a></header>
+<div class="hero"><div><div class="eyebrow">JIEUM · EASY INQUIRY</div><h1>제작 문의 · 5가지 선택</h1><p>항목을 눌러 선택하고 수량을 입력하세요. 작성한 답변을 복사해 카카오톡 오픈채팅으로 전달할 수 있습니다.</p></div></div>
+<main>
+<div class="intro"><strong>다이마루 전문 봉제공장 지음</strong><p>해당 화면의 입력 내용은 서버에 저장되거나 자동 발송되지 않습니다. 작성 완료 후 카카오톡에 직접 붙여넣어 보내주셔야 상담이 접수됩니다.</p></div>
+<form id="inquiry-form">
+<section class="step"><div class="step-head"><span class="number">1</span><h2>남성복인가요, 여성복인가요?</h2></div>
+<fieldset><legend class="sub">제작할 의류 종류를 선택해 주세요.</legend><div class="choices">
+<label class="choice"><input type="radio" name="gender" value="남성복" required><span>남성복</span></label>
+<label class="choice"><input type="radio" name="gender" value="여성복"><span>여성복</span></label>
+<label class="choice"><input type="radio" name="gender" value="남녀공용"><span>남녀공용</span></label>
+</div></fieldset></section>
+<section class="step"><div class="step-head"><span class="number">2</span><h2>원단을 보유하고 계신가요?</h2></div>
+<fieldset><legend class="sub">원단 준비 상태를 선택해 주세요.</legend><div class="choices">
+<label class="choice"><input type="radio" name="fabric" value="보유" required><span>원단 보유</span></label>
+<label class="choice"><input type="radio" name="fabric" value="미보유"><span>원단 미보유</span></label>
+<label class="choice"><input type="radio" name="fabric" value="준비 중"><span>준비 중</span></label>
+</div></fieldset>
+<div class="field"><label for="fabric-type">원단 종류 (선택)</label><input id="fabric-type" maxlength="100" placeholder="예: 20수 싱글, 헤비쭈리"></div>
+</section>
+<section class="step"><div class="step-head"><span class="number">3</span><h2>컬러와 사이즈가 결정됐나요?</h2></div><div class="dual">
+<fieldset><legend class="mini-title">컬러 확정 여부</legend><div class="choices">
+<label class="choice"><input type="radio" name="color-fixed" value="확정" required><span>확정</span></label>
+<label class="choice"><input type="radio" name="color-fixed" value="미확정"><span>미확정</span></label>
+</div></fieldset>
+<fieldset><legend class="mini-title">사이즈 확정 여부</legend><div class="choices">
+<label class="choice"><input type="radio" name="size-fixed" value="확정" required><span>확정</span></label>
+<label class="choice"><input type="radio" name="size-fixed" value="미확정"><span>미확정</span></label>
+</div></fieldset></div>
+<div class="dual">
+<div class="field"><label for="colors">컬러 목록 (선택)</label><input id="colors" maxlength="250" placeholder="예: 블랙, 오트밀"></div>
+<div class="field"><label for="sizes">사이즈 목록 (선택)</label><input id="sizes" maxlength="250" placeholder="예: S, M, L, XL"></div>
+</div></section>
+<section class="step"><div class="step-head"><span class="number">4</span><h2>나염·자수 종류를 알려주세요.</h2></div><div class="dual">
+<div class="field"><label for="print-type">나염 종류</label><select id="print-type" required>
+<option value="">선택해 주세요</option><option>없음</option><option>실크스크린</option><option>DTF</option><option>DTG</option><option>전사</option><option>기타</option><option>미정</option>
+</select></div>
+<div class="field"><label for="embroidery-type">자수 종류</label><select id="embroidery-type" required>
+<option value="">선택해 주세요</option><option>없음</option><option>컴퓨터 자수</option><option>와펜·패치</option><option>기타</option><option>미정</option>
+</select></div></div>
+<div class="field"><label for="decoration-detail">나염·자수 위치나 사양 (선택)</label><input id="decoration-detail" maxlength="250" placeholder="예: 왼쪽 가슴 자수, 등판 1도 나염"></div>
+<p class="note">나염·자수는 지음에서 직접 진행하지 않는 작업입니다. 이 질문은 봉제 사양을 확인하기 위한 항목입니다.</p>
+</section>
+<section class="step"><div class="step-head"><span class="number">5</span><h2>컬러별 · 사이즈별 수량</h2></div>
+<p class="sub">컬러와 사이즈 조합마다 한 줄씩 입력하세요. 아직 미정이면 비워두셔도 됩니다.</p>
+<div class="matrix" id="matrix"></div>
+<button type="button" class="add-row" id="add-row">+ 컬러 / 사이즈 수량 추가하기</button>
+<div class="total" id="total" aria-live="polite">입력한 수량 합계: 아직 없음</div>
+</section>
+<div class="actions">
+<button class="btn primary" type="submit" style="width:100%">문의 내용 만들기</button>
+<p class="helper">완료한 내용은 복사한 후 오픈채팅방에 붙여넣어 전송합니다. 참고 제품 사진과 작업지시서는 채팅방에 따로 첨부해 주세요.</p>
+<p id="error" role="alert" hidden></p>
+<div id="output" hidden>
+<h3>제작 문의 내용이 만들어졌습니다.</h3><p class="sub">아래 내용을 복사한 후 카카오톡에서 붙여넣으세요.</p>
+<textarea id="summary" readonly aria-label="복사할 제작 문의 내용"></textarea>
+<div class="action-row"><button type="button" class="btn primary" id="copy-btn">① 문의 내용 복사</button><a class="btn kakao" id="chat-btn" href="https://open.kakao.com/o/sGmBCpUi" target="_blank" rel="noopener noreferrer">② 카카오톡 오픈채팅 열기 ↗</a></div>
+<p id="status" role="status" aria-live="polite"></p>
+</div></div>
+</form>
+</main>
+<footer>지음 JIEUM · 서울 동대문구 천호대로 48, 2층 · 02-2235-2189<br><a href="/privacy-info.html">개인정보 안내</a></footer>
+<a class="fixed-help" href="https://open.kakao.com/o/sGmBCpUi" target="_blank" rel="noopener noreferrer">카카오톡 상담방 바로가기 ↗</a>
+<script>
+(function(){
+'use strict';
+var form=document.getElementById('inquiry-form');
+var matrix=document.getElementById('matrix');
+var total=document.getElementById('total');
+var output=document.getElementById('output');
+var summary=document.getElementById('summary');
+var status=document.getElementById('status');
+function get(id){return document.getElementById(id).value.trim();}
+function selected(name){var input=form.querySelector('input[name="'+name+'"]:checked');return input?input.value:'미정';}
+function addRow(){
+ var row=document.createElement('div');row.className='matrix-row';
+ row.innerHTML='<div><label>컬러</label><input class="color" maxlength="60" placeholder="블랙"></div>'+
+ '<div><label>사이즈</label><input class="size" maxlength="40" placeholder="M"></div>'+
+ '<div><label>수량(장)</label><input class="qty" type="number" inputmode="numeric" min="1" max="999999" placeholder="20"></div>'+
+ '<button type="button" class="remove-row" aria-label="해당 수량 행 삭제">삭제</button>';
+ row.querySelector('.remove-row').addEventListener('click',function(){row.remove();if(!matrix.children.length)addRow();recalc();});
+ row.querySelector('.qty').addEventListener('input',recalc);
+ matrix.appendChild(row);
+ recalc();
+}
+function recalc(){
+ var qtys=[].slice.call(matrix.querySelectorAll('.qty'));var nums=qtys.map(function(x){return Number(x.value);}).filter(function(n){return Number.isFinite(n)&&n>0;});
+ total.textContent='입력한 수량 합계: '+(nums.length?nums.reduce(function(a,b){return a+b;},0).toLocaleString('ko-KR')+'장':'아직 없음');
+}
+document.getElementById('add-row').addEventListener('click',addRow);addRow();
+form.addEventListener('submit',function(ev){
+ ev.preventDefault();
+ if(!form.reportValidity())return;
+ var rows=[].slice.call(matrix.querySelectorAll('.matrix-row')).map(function(r){
+ var c=r.querySelector('.color').value.trim(),s=r.querySelector('.size').value.trim(),q=r.querySelector('.qty').value.trim();
+ return(c||s||q)?('· '+(c||'컬러 미정')+' / '+(s||'사이즈 미정')+' / '+(q?q+'장':'수량 미정')):null;
+ }).filter(Boolean);
+ var nums=[].slice.call(matrix.querySelectorAll('.qty')).map(function(i){return Number(i.value);}).filter(function(n){return Number.isFinite(n)&&n>0;});
+ var sum=nums.reduce(function(a,b){return a+b;},0);
+ var lines=['[지음 다이마루 제작 문의]','',
+ '1. 의류 구분: '+selected('gender'),
+ '2. 원단 보유 여부: '+selected('fabric')+(get('fabric-type')?' ('+get('fabric-type')+')':''),
+ '3. 컬러 확정: '+selected('color-fixed')+(get('colors')?' / '+get('colors'):''),
+ '   사이즈 확정: '+selected('size-fixed')+(get('sizes')?' / '+get('sizes'):''),
+ '4. 나염 종류: '+get('print-type'),
+ '   자수 종류: '+get('embroidery-type')];
+ if(get('decoration-detail'))lines.push('   위치/사양: '+get('decoration-detail'));
+ lines.push('5. 컬러별·사이즈별 수량:');
+ rows.forEach(function(x){lines.push(x);});
+ if(!rows.length)lines.push('· 미정');
+ lines.push('확인된 수량 합계: '+(nums.length?sum.toLocaleString('ko-KR')+'장':'미정'));
+ lines.push('','※ 참고 사진 또는 작업지시서는 별도로 첨부합니다.');
+ summary.value=lines.join('\n');
+ output.hidden=false;status.textContent='';
+ output.scrollIntoView({behavior:'smooth',block:'start'});
+ if(window.jieumTrack)window.jieumTrack('quote_prepared',{form_type:'openchat_choices'});
+});
+document.getElementById('copy-btn').addEventListener('click',async function(){
+ var copied=false;
+ try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(summary.value);copied=true;}}catch(e){}
+ if(!copied){summary.focus();summary.select();try{copied=document.execCommand('copy');}catch(e){}}
+ status.textContent=copied?'복사 완료! 이제 ② 카카오톡 오픈채팅 열기를 눌러 붙여넣으세요.':'자동 복사가 차단됐습니다. 위 내용을 길게 눌러 복사해 주세요.';
+ if(copied&&window.jieumTrack)window.jieumTrack('quote_copy',{form_type:'openchat_choices'});
+});
+document.getElementById('chat-btn').addEventListener('click',function(){if(window.jieumTrack)window.jieumTrack('quote_kakao_open',{form_type:'openchat_choices'});});
+})();
+</script>
+</body></html>

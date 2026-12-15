@@ -49,8 +49,8 @@ footer{background:#151c27;color:#dce0e5;padding:28px 18px 90px;font-size:13px;te
 footer a{color:#e0cbab}.fixed-help{position:fixed;bottom:12px;right:12px;border-radius:999px;background:#fee500;color:#151515;text-decoration:none;padding:10px 17px;font-weight:800;box-shadow:0 5px 20px #0002;border:2px solid white;font-size:14px}
 @media(max-width:570px){.hero{padding:33px 6%}.step{padding:18px 15px}.step h2{font-size:17px}.dual{grid-template-columns:1fr}.choice{flex-basis:100px}.matrix-row{grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,.75fr)}.remove-row{grid-column:1/-1;min-height:34px;padding:4px}.action-row>*{flex-basis:100%}main{padding:15px 10px 60px}.fixed-help{left:12px;right:12px;text-align:center;border-radius:12px}}
 </style>
-<script src="/analytics-config.js" defer></script><script src="/site-tools.js" defer></script><script src="/consultation-hours.js" defer></script>
-</head><body><div style="padding:10px 16px;text-align:center;background:#f4efe5;color:#243040;font:600 14px/1.6 Arial,sans-serif" role="status">상담시간 17:30~19:30 (한국시간) · <span data-jieum-hours-status>상담시간 확인 중</span></div>
+<script src="/analytics-config.js" defer></script><script src="/site-tools.js" defer></script><script src="/consultation-hours.js?v=20261215-2" defer></script>
+</head><body><div style="padding:10px 16px;text-align:center;background:#f4efe5;color:#243040;font:600 14px/1.6 Arial,sans-serif" role="status">카카오톡 상담시간 매일 17:30~19:30 (한국시간) · <span data-jieum-hours-status>상담시간 확인 중</span><noscript> · 상담 연결을 위해 자바스크립트를 활성화해 주세요.</noscript></div>
 <header><a class="brand" href="/">JIEUM</a><a class="back" href="/">홈페이지로 돌아가기 ↗</a></header>
 <div class="hero"><div><div class="eyebrow">JIEUM · EASY INQUIRY</div><h1>제작 문의 · 5가지 선택</h1><p>항목을 눌러 선택하고 수량을 입력하세요. 작성한 답변을 복사해 카카오톡 오픈채팅으로 전달할 수 있습니다.</p></div></div>
 <main>
@@ -171,7 +171,7 @@ document.getElementById('copy-btn').addEventListener('click',async function(){
  var copied=false;
  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(summary.value);copied=true;}}catch(e){}
  if(!copied){summary.focus();summary.select();try{copied=document.execCommand('copy');}catch(e){}}
- status.textContent=copied?'복사 완료! 이제 ② 카카오톡 오픈채팅 열기를 눌러 붙여넣으세요.':'자동 복사가 차단됐습니다. 위 내용을 길게 눌러 복사해 주세요.';
+ status.textContent=copied?'복사 완료! 상담시간(매일 17:30~19:30)에 카카오톡 상담방을 열고 붙여넣으세요.':'자동 복사가 차단됐습니다. 위 내용을 길게 눌러 복사해 주세요.';
  if(copied&&window.jieumTrack)window.jieumTrack('quote_copy',{form_type:'openchat_choices'});
 });
 document.getElementById('chat-btn').addEventListener('click',function(){if(window.jieumTrack)window.jieumTrack('quote_kakao_open',{form_type:'openchat_choices'});});
